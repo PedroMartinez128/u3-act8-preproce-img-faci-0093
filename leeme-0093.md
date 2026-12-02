@@ -2,7 +2,6 @@
 ## ALUMNO : PEDRO RAMSES MARTINEZ FUENTES NC. 0093
 ## 1. IMAGEN ORIGINAL NC.0093
 [alt text](resultados/01_original.jpg) 
-![alt text](resultados/11_canal_verde.jpg) ![alt text](resultados/12_canal_rojo.jpg) ![alt text](resultados/13_canal_azul.jpg)
 ## 2.IMAGEN EN ESCALA DE GRISES NC.0093
 ![alt text](resultados/02_grises.jpg)
 ## DETECCION DE ROSTROS NC.0093
