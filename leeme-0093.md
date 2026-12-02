@@ -1,7 +1,7 @@
 # UIII Ac8 Preprocesamiento de Imágenes Faciales para Redes Neuronales usando OpenCV en Python
 ## ALUMNO : PEDRO RAMSES MARTINEZ FUENTES NC. 0093
 ## 1. IMAGEN ORIGINAL NC.0093
-[alt text](resultados/01_original.jpg) 
+![Andy-warhol.jpg](Andy-warhol.jpg)
 ## 2.IMAGEN EN ESCALA DE GRISES NC.0093
 ![alt text](resultados/02_grises.jpg)
 ## DETECCION DE ROSTROS NC.0093
